@@ -24,7 +24,8 @@ Below I have listed every file in this repository and what each one contains.
 | `tuning_xgboost.csv` | My hyperparameter tuning results for XGBoost. |
 | `tuning_neural_network.csv` | My hyperparameter tuning results for the neural network. |
 | `shap_importance.csv` | The most important features of my XGBoost model, measured with SHAP. |
-
+| `SharonKarabel_Capstone final.html` | Complete project notebook in HTML format, covering data preprocessing, EDA, model development, training, optimization, analysis, and final evaluation.|
+| `SharonKarabel_Capstone final.pdf` | Complete project report in PDF format, covering data preprocessing, EDA, model development, training, optimization, analysis, and final evaluation.|
 ## Data source
 
 The original dataset is not stored in this repository. My notebook reads it directly from Kaggle: *India Air Quality Data* (`shrutibhargava94/india-air-quality-data`).
