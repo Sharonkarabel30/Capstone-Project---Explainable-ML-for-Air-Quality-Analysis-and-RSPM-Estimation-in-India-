@@ -11,7 +11,7 @@ Below I have listed every file in this repository and what each one contains.
 |---|---|
 | `README.md` | This file. It explains what is in my repository. |
 | `LICENSE` | The license for this project. |
-| `SharonKarabel_Capstone final.ipynb` | My complete project notebook. It covers data cleaning, exploratory data analysis, model and pipeline design, model training, model optimization, and model analysis and discussion, followed by the final test evaluation. I ran it on Kaggle. |
+| `SharonKarabel_Capstone final.project.ipynb` | My complete project notebook. It covers data cleaning, exploratory data analysis, model and pipeline design, model training, model optimization, and model analysis and discussion, followed by the final test evaluation. I ran it on Kaggle. |
 | `Air_pollution_Dashboard.html` | An interactive web page where I present my data, my model results and live predictions from my two final models. |
 | `preprocessor.joblib` | My fitted preprocessing pipeline (filling missing values, scaling and one-hot encoding). |
 | `xgboost_rspm.json` | My tuned XGBoost model. |
@@ -24,7 +24,7 @@ Below I have listed every file in this repository and what each one contains.
 | `tuning_xgboost.csv` | My hyperparameter tuning results for XGBoost. |
 | `tuning_neural_network.csv` | My hyperparameter tuning results for the neural network. |
 | `shap_importance.csv` | The most important features of my XGBoost model, measured with SHAP. |
-| `SharonKarabel_Capstone final.html` | Complete project notebook in HTML format, covering data preprocessing, EDA, model development, training, optimization, analysis, and final evaluation.|
+| `SharonKarabel_Capstone final_Project.html` | Complete project notebook in HTML format, covering data preprocessing, EDA, model development, training, optimization, analysis, and final evaluation.|
 | `SharonKarabel_Capstone final.pdf` | Complete project report in PDF format, covering data preprocessing, EDA, model development, training, optimization, analysis, and final evaluation.|
 ## Data source
 
