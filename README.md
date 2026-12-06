@@ -29,3 +29,5 @@ Below I have listed every file in this repository and what each one contains.
 ## Data source
 
 The original dataset is not stored in this repository. My notebook reads it directly from Kaggle: *India Air Quality Data* (`shrutibhargava94/india-air-quality-data`).
+
+NOTE: I first tried to deploy the dashboard with Streamlit and Hugging Face Spaces but ran into deployment issues with both. To get a working version, I used an AI tool to help build the dashboard as a single self-contained HTML page. It uses the models and data I trained and exported in the notebook (Section 12), and both models run directly in the browser without a server.
