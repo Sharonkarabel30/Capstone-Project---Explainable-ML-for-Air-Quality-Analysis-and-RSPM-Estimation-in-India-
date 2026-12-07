@@ -2,7 +2,7 @@
 
 This repository contains my capstone project for AAI-590, Master of Science in Applied Artificial Intelligence (University of San Diego). In this project I estimate the daily concentration of respirable suspended particulate matter (RSPM, PM10) at air-quality monitoring stations in India, using the India Air Quality Data from Kaggle (Central Pollution Control Board). I compare six models (a median baseline, Ridge Regression, Random Forest, XGBoost, a feed-forward neural network and an entity-embedding neural network) and explain the best model with SHAP.
 
--- *Project Status: Completed*
+*Project Status: Completed*
 
 This project is a part of the AAI-590 Capstone course in the Applied Artificial Intelligence Program at the University of San Diego (USD).
 
@@ -87,3 +87,11 @@ The original dataset is not stored in this repository. My notebook reads it dire
 ## Note on the dashboard
 
 I first tried to deploy the dashboard with Streamlit and Hugging Face Spaces but ran into deployment issues with both. To get a working version, I used an AI tool to help build the dashboard as a single self-contained HTML page. It uses the models and data I trained and exported in the notebook (Section 12), and both models run directly in the browser without a server.
+
+## License
+
+This project is licensed under the Apache License 2.0. See the LICENSE file for details.
+
+## Acknowledgments
+
+I would like to thank my professor, Mr.Zahid Wani, faculty of the MS in Applied Artificial Intelligence program at the University of San Diego for his guidance and feedback throughout this project. I also thank the Central Pollution Control Board of India and the Kaggle contributor who made the India Air Quality Data publicly available.
