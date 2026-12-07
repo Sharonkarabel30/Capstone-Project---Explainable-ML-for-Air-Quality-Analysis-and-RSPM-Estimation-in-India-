@@ -2,6 +2,39 @@
 
 This repository contains my capstone project for AAI-590, Master of Science in Applied Artificial Intelligence (University of San Diego). In this project I estimate the daily concentration of respirable suspended particulate matter (RSPM, PM10) at air-quality monitoring stations in India, using the India Air Quality Data from Kaggle (Central Pollution Control Board). I compare six models (a median baseline, Ridge Regression, Random Forest, XGBoost, a feed-forward neural network and an entity-embedding neural network) and explain the best model with SHAP.
 
+-- *Project Status: Completed*
+
+This project is a part of the AAI-590 Capstone course in the Applied Artificial Intelligence Program at the University of San Diego (USD).
+
+## Contributor
+
+* Sharon Karabel (individual project)
+
+## Methods Used
+
+* Machine Learning
+* Deep Learning (entity embeddings for categorical data)
+* Explainable AI (SHAP)
+* Data Cleaning and Manipulation
+* Exploratory Data Analysis and Data Visualization
+* Time-based (chronological) model validation
+
+## Technologies
+
+* Python (Kaggle Notebook, GPU T4)
+* pandas, NumPy, SciPy
+* scikit-learn, XGBoost
+* TensorFlow / Keras
+* SHAP
+* Matplotlib, Seaborn
+* HTML, JavaScript and Plotly (dashboard), hosted on GitHub Pages
+
+## Project Description
+
+The dataset is the India Air Quality Data from Kaggle, collected by India's Central Pollution Control Board. It has 435,742 daily air samples from 304 cities in 37 states and union territories. After cleaning, I used 395,029 records from 2003 to 2015. The target is RSPM (PM10), and the inputs are SO2, NO2, state, city, area type, year and month.
+
+My questions were: how accurately can a station's daily PM10 be estimated from the gases measured alongside it, its location and the season, and what drives the predictions? My hypothesis was that non-linear models would clearly beat a linear model and a simple baseline. I trained on 2003–2012, tuned on 2013–2014 and tested once on 2015. The tuned XGBoost model and the entity-embedding neural network performed best (test MAE about 32.5 µg/m³, R² about 0.45). The main challenges were missing values, inconsistent labels, extreme readings, and under-prediction of the most polluted days, which depend on weather data that the dataset does not include.
+
 * **Dashboard:** https://sharonkarabel30.github.io/Capstone-Project---Explainable-ML-for-Air-Quality-Analysis-and-RSPM-Estimation-in-India-/Air_pollution_Dashboard.html
 
 Below I have listed every file in this repository and what each one contains.
